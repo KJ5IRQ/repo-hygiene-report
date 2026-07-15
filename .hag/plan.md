@@ -6,7 +6,7 @@ The hygiene MVP is complete. One terminal-safety edge remains: argparse usage er
 
 Implemented in commit `c48bc6c`.
 
-## 2. Sanitize invalid CLI invocation diagnostics
+## 2. Sanitize invalid CLI invocation diagnostics — complete
 
 - JSON-quote argparse errors under a fixed program label.
 - Add a control-bearing unknown-argument regression.
