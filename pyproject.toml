@@ -6,6 +6,8 @@ name="repo-hygiene-report"
 version="0.1.0"
 description="Report explicit repository hygiene gaps"
 requires-python=">=3.11"
+license={text="MIT"}
+readme="README.md"
 [project.scripts]
 repo-hygiene-report="repo_hygiene_report.cli:main"
 [tool.setuptools]
